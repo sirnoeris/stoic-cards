@@ -1,0 +1,9 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
+ios/Stoic.xcodeproj/xcuserdata/
+ios/Stoic.xcodeproj/project.xcworkspace/xcuserdata/
+.build/
+.swiftpm/
+*.moved-aside

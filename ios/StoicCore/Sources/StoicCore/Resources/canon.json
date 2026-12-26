@@ -1,0 +1,907 @@
+{
+  "version": 1,
+  "title": "Stoic Canon",
+  "translators": {
+    "Marcus Aurelius": "George Long",
+    "Epictetus": "W. A. Oldfather",
+    "Seneca": "Richard M. Gummere"
+  },
+  "passages": [
+    {
+      "id": "marcus-2-1",
+      "author": "Marcus Aurelius",
+      "quote": "Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial.",
+      "work": "Meditations",
+      "section": "2.1",
+      "translator": "George Long",
+      "themes": [
+        "morning",
+        "people",
+        "patience"
+      ],
+      "meaning": "Marcus starts the day by expecting friction from other people, then remembering that their faults come from ignorance of good and evil. The point is preparation, not cynicism: if you name the difficulty in advance, it is less likely to hijack your temper.",
+      "scenario": "The group chat is already loud before breakfast: a colleague takes credit for shared work, a relative forwards a scolding voice note, and the train is delayed. None of that is a surprise if the morning began with a clear picture of ordinary human behaviour.",
+      "practice": "Before opening any app, name one difficult person you may meet today and decide how you will answer them."
+    },
+    {
+      "id": "marcus-2-5",
+      "author": "Marcus Aurelius",
+      "quote": "Every moment think steadily as a Roman and a man to do what thou hast in hand with perfect and simple dignity, and feeling of affection, and freedom, and justice, and to give thyself relief from all other thoughts.",
+      "work": "Meditations",
+      "section": "2.5",
+      "translator": "George Long",
+      "themes": [
+        "attention",
+        "duty",
+        "simplicity"
+      ],
+      "meaning": "The work in front of you is enough. Dignity here is not stiffness; it is doing the present task cleanly, with fairness and without the extra noise of reputation, comparison, or unfinished arguments.",
+      "scenario": "A half-written email sits open while three other tabs argue for attention. The useful move is to finish the sentence you are on, send what is ready, and leave the rest until its turn.",
+      "practice": "Choose one task this morning and finish it without switching to a second screen."
+    },
+    {
+      "id": "marcus-2-11",
+      "author": "Marcus Aurelius",
+      "quote": "Since it is possible that thou mayest depart from life this very moment, regulate every act and thought accordingly.",
+      "work": "Meditations",
+      "section": "2.11",
+      "translator": "George Long",
+      "themes": [
+        "mortality",
+        "urgency",
+        "attention"
+      ],
+      "meaning": "Mortality is used as a measuring stick, not a threat. If this hour might be the last, pettiness, delay, and borrowed opinions look smaller, and the next honest action looks clearer.",
+      "scenario": "You keep postponing a conversation with a friend because the week feels crowded. The unfinished talk is still sitting there at night, heavier than the five minutes it would take.",
+      "practice": "Send the message or make the call you have been saving for a more convenient day."
+    },
+    {
+      "id": "marcus-4-3",
+      "author": "Marcus Aurelius",
+      "quote": "But this is altogether a mark of the most common sort of men, for it is in thy power whenever thou shalt choose to retire into thyself. For nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul, particularly when he has within him such thoughts that by looking into them he is immediately in perfect tranquillity",
+      "work": "Meditations",
+      "section": "4.3",
+      "translator": "George Long",
+      "themes": [
+        "retreat",
+        "mind",
+        "tranquillity"
+      ],
+      "meaning": "A holiday, a closed door, or a quieter city can help, but the more reliable retreat is inward. If the mind is stocked with a few sound principles, a noisy room can still be a place of rest.",
+      "scenario": "The open-plan office is loud and the only free meeting room is booked. Two minutes with eyes off the screen, recalling one sentence you trust, does more than waiting for the perfect quiet afternoon.",
+      "practice": "Take two quiet minutes in the middle of the day and recall one principle you want to keep."
+    },
+    {
+      "id": "marcus-4-7",
+      "author": "Marcus Aurelius",
+      "quote": "Take away thy opinion, and then there is taken away the complaint, \"I have been harmed.\" Take away the complaint, \"I have been harmed,\" and the harm is taken away.",
+      "work": "Meditations",
+      "section": "4.7",
+      "translator": "George Long",
+      "themes": [
+        "judgment",
+        "injury",
+        "perception"
+      ],
+      "meaning": "Harm, as felt injury, depends on the story you attach to an event. Remove the verdict that you have been wronged, and the sting often loosens even if the facts stay the same.",
+      "scenario": "A teammate rewrites your slide without asking. The lost wording is real; the extra suffering is the running commentary that this proves you are invisible.",
+      "practice": "When you catch yourself saying you were harmed, rewrite the event in plain facts with no verdict attached."
+    },
+    {
+      "id": "marcus-4-17",
+      "author": "Marcus Aurelius",
+      "quote": "Do not act as if thou wert going to live ten thousand years. Death hangs over thee. While thou livest, while it is in thy power, be good.",
+      "work": "Meditations",
+      "section": "4.17",
+      "translator": "George Long",
+      "themes": [
+        "mortality",
+        "virtue",
+        "urgency"
+      ],
+      "meaning": "Infinite time is a fantasy that licenses delay. Goodness is available now, in the next act, and waiting for a longer life is a way of never beginning.",
+      "scenario": "The notebook of 'someday' projects keeps growing: learn the language, repair the friendship, start the evening walk. The calendar does not owe you those later years.",
+      "practice": "Do one postponed kindness today, while it is still in your power."
+    },
+    {
+      "id": "marcus-4-49",
+      "author": "Marcus Aurelius",
+      "quote": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+      "work": "Meditations",
+      "section": "4.49",
+      "translator": "George Long",
+      "themes": [
+        "steadiness",
+        "adversity",
+        "character"
+      ],
+      "meaning": "Waves do not negotiate with the headland. The image is of a character that stays itself while pressure arrives, so the surrounding turmoil loses some of its force.",
+      "scenario": "A tense family dinner keeps returning to the same argument. Raising your voice adds another wave; answering once, calmly, and then eating, lets the surge spend itself.",
+      "practice": "In the next tense exchange, keep your voice level and answer only the actual question."
+    },
+    {
+      "id": "marcus-5-1",
+      "author": "Marcus Aurelius",
+      "quote": "In the morning when thou risest unwillingly, let this thought be present,--I am rising to the work of a human being.",
+      "work": "Meditations",
+      "section": "5.1",
+      "translator": "George Long",
+      "themes": [
+        "morning",
+        "work",
+        "purpose"
+      ],
+      "meaning": "Reluctance at dawn is ordinary. Marcus answers it by naming the day's work as human work: contribution, not comfort. Rest has its place; staying in bed to avoid a useful day does not.",
+      "scenario": "The alarm goes off and the warm room argues for ten more minutes, then twenty. The emails, the school run, and the unfinished draft are still waiting, only later and more cramped.",
+      "practice": "When the alarm sounds, stand up before negotiating with yourself."
+    },
+    {
+      "id": "marcus-5-9",
+      "author": "Marcus Aurelius",
+      "quote": "Be not disgusted, nor discouraged, nor dissatisfied, if thou dost not succeed in doing everything according to right principles, but when thou hast failed, return back again, and be content if the greater part of what thou doest is consistent with man's nature, and love this to which thou returnest",
+      "work": "Meditations",
+      "section": "5.9",
+      "translator": "George Long",
+      "themes": [
+        "failure",
+        "practice",
+        "return"
+      ],
+      "meaning": "Philosophy is a practice with missed days, not a perfect record. The useful movement is to return without drama, glad to be back, rather than treating one lapse as proof that the work is pointless.",
+      "scenario": "You meant to keep a short evening review and skipped four nights after a late shift. Starting again tonight counts; writing a speech about lost discipline does not.",
+      "practice": "If you slipped yesterday, resume the practice today without a speech about the lapse."
+    },
+    {
+      "id": "marcus-5-16",
+      "author": "Marcus Aurelius",
+      "quote": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+      "work": "Meditations",
+      "section": "5.16",
+      "translator": "George Long",
+      "themes": [
+        "thoughts",
+        "character",
+        "habits"
+      ],
+      "meaning": "Repeated thoughts leave a colour on the mind. What you rehearse in private becomes the tone of your judgements, so the diet of attention is a moral matter, not a mood accessory.",
+      "scenario": "The last half hour before sleep is spent on outrage clips. By morning the first thought is already argumentative, as if the day had started in someone else's fight.",
+      "practice": "Replace the last ten minutes of scrolling tonight with one page of a book or a short written recap of the day."
+    },
+    {
+      "id": "marcus-5-19",
+      "author": "Marcus Aurelius",
+      "quote": "Things themselves touch not the soul, not in the least degree; nor have they admission to the soul, nor can they turn or move the soul: but the soul turns and moves itself alone, and whatever judgments it may think proper to make, such it makes for itself the things which present themselves to it.",
+      "work": "Meditations",
+      "section": "5.19",
+      "translator": "George Long",
+      "themes": [
+        "judgment",
+        "soul",
+        "impressions"
+      ],
+      "meaning": "Events arrive; the soul supplies the meaning. A delay, a remark, or a bill does not enter the mind by itself. The movement happens when you assent to a judgement about it.",
+      "scenario": "A delayed train is a delayed train. The story that the day is ruined, that someone is incompetent, that you cannot cope, is added afterwards, and that addition is yours to withhold.",
+      "practice": "When something goes wrong, state the bare fact once, then choose the next useful action."
+    },
+    {
+      "id": "marcus-5-20",
+      "author": "Marcus Aurelius",
+      "quote": "Now it is true that these may impede my action, but they are no impediments to my affects and disposition, which have the power of acting conditionally and changing: for the mind converts and changes every hindrance to its activity into an aid; and so that which is a hindrance is made a furtherance to an act; and that which is an obstacle on the road helps us on this road.",
+      "work": "Meditations",
+      "section": "5.20",
+      "translator": "George Long",
+      "themes": [
+        "obstacles",
+        "action",
+        "resourcefulness"
+      ],
+      "meaning": "A blocked path can become the work itself. The mind that stays with the obstacle, rather than mourning the original plan, finds a use for what stood in the way.",
+      "scenario": "The venue cancels the workshop you prepared. The same material can become a short note for the team, a recorded walkthrough, or a tighter outline for next month.",
+      "practice": "Take one current obstacle and write the next useful step it still allows."
+    },
+    {
+      "id": "marcus-6-6",
+      "author": "Marcus Aurelius",
+      "quote": "The best way of avenging thyself is not to become like [the wrong-doer].",
+      "work": "Meditations",
+      "section": "6.6",
+      "translator": "George Long",
+      "themes": [
+        "revenge",
+        "character",
+        "restraint"
+      ],
+      "meaning": "Copying the injury keeps the injury alive and changes you into the thing you opposed. The stronger reply is to refuse the imitation, even when a sharp answer would feel satisfying.",
+      "scenario": "A sarcastic reply lands in the thread and the easy next line would be equally cutting. Matching the tone wins the minute and loses the standard you meant to keep.",
+      "practice": "Leave one provocation unanswered today, or answer it without adopting its tone."
+    },
+    {
+      "id": "marcus-6-21",
+      "author": "Marcus Aurelius",
+      "quote": "If any man is able to convince me and show me that I do not think or act right, I will gladly change; for I seek the truth, by which no man was ever injured.",
+      "work": "Meditations",
+      "section": "6.21",
+      "translator": "George Long",
+      "themes": [
+        "truth",
+        "humility",
+        "correction"
+      ],
+      "meaning": "Being shown wrong is treated as a gift, because error is the real injury. Gladness here is not humiliation; it is relief at being closer to what is actually the case.",
+      "scenario": "A junior colleague points out a mistake in the figures you circulated. Defending the first version protects pride; correcting the sheet protects the work.",
+      "practice": "Ask one person today what you may have missed, and thank them if they show you."
+    },
+    {
+      "id": "marcus-7-8",
+      "author": "Marcus Aurelius",
+      "quote": "Let not future things disturb thee, for thou wilt come to them, if it shall be necessary, having with thee the same reason which now thou usest for present things.",
+      "work": "Meditations",
+      "section": "7.8",
+      "translator": "George Long",
+      "themes": [
+        "future",
+        "reason",
+        "anxiety"
+      ],
+      "meaning": "The future is not faced with a different mind from the one you have now. Worry spends today's reason on events that, if they arrive, will be met with that same faculty.",
+      "scenario": "Next week's review meeting is already occupying Tuesday night. The preparation that helps is a short outline; the rest is rehearsal of a scene that has not happened.",
+      "practice": "Write the one preparation step the future event actually needs, then return to today's work."
+    },
+    {
+      "id": "marcus-7-59",
+      "author": "Marcus Aurelius",
+      "quote": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig.",
+      "work": "Meditations",
+      "section": "7.59",
+      "translator": "George Long",
+      "themes": [
+        "inner life",
+        "good",
+        "attention"
+      ],
+      "meaning": "The source of a good life is not a new purchase or a change of scene. It is the examined inner life, kept open by repeated attention rather than a single insight.",
+      "scenario": "A free evening fills itself with browsing for a better chair, a better course, a better city. The quieter work is to sit with the day you already had and see what it asked of you.",
+      "practice": "Spend five minutes tonight reviewing one choice you made and whether you would make it again."
+    },
+    {
+      "id": "marcus-7-67",
+      "author": "Marcus Aurelius",
+      "quote": "Always bear this in mind; and another thing too, that very little indeed is necessary for living a happy life. And because thou hast despaired of becoming a dialectician and skilled in the knowledge of nature, do not for this reason renounce the hope of being both free and modest, and social and obedient to God.",
+      "work": "Meditations",
+      "section": "7.67",
+      "translator": "George Long",
+      "themes": [
+        "happiness",
+        "simplicity",
+        "freedom"
+      ],
+      "meaning": "A good life does not require mastery of every technical art. Freedom, modesty, and sociability remain available even if you will never be a specialist in logic or physics.",
+      "scenario": "You abandon a reading plan because the commentary is dense and you are not a scholar. The day's real test was whether you spoke honestly and treated people decently.",
+      "practice": "Do one modest, useful act for someone nearby without waiting to feel fully prepared."
+    },
+    {
+      "id": "marcus-8-36",
+      "author": "Marcus Aurelius",
+      "quote": "Do not disturb thyself by thinking of the whole of thy life. Let not thy thoughts at once embrace all the various troubles which thou mayest expect to befall thee: but on every occasion ask thyself, What is there in this which is intolerable and past bearing?",
+      "work": "Meditations",
+      "section": "8.36",
+      "translator": "George Long",
+      "themes": [
+        "present",
+        "overwhelm",
+        "measure"
+      ],
+      "meaning": "Life as a single pile is unbearable. The present portion, examined alone, is usually smaller than the imagined total. The question is whether this hour, not the whole biography, is past bearing.",
+      "scenario": "Rent, a parent's appointment, a looming deadline, and a broken appliance arrive in the same week. Taken together they roar; taken one at a time they become phone calls and lists.",
+      "practice": "Name the one present difficulty in front of you and handle only that for the next half hour."
+    },
+    {
+      "id": "marcus-8-47",
+      "author": "Marcus Aurelius",
+      "quote": "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now.",
+      "work": "Meditations",
+      "section": "8.47",
+      "translator": "George Long",
+      "themes": [
+        "judgment",
+        "pain",
+        "agency"
+      ],
+      "meaning": "External things can inconvenience the body and the schedule. The disturbance that lingers is the judgement that this should not have happened, or that it makes you less. That judgement can be revised.",
+      "scenario": "A review calls your draft 'unclear.' The sentence is information. The heat in your face comes from the added judgement that you have been exposed as inadequate.",
+      "practice": "After the next sting of criticism, write the useful fact it contains and drop the rest."
+    },
+    {
+      "id": "marcus-10-16",
+      "author": "Marcus Aurelius",
+      "quote": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+      "work": "Meditations",
+      "section": "10.16",
+      "translator": "George Long",
+      "themes": [
+        "action",
+        "character",
+        "practice"
+      ],
+      "meaning": "Talk about virtue can become a substitute for virtue. The instruction is blunt: stop describing the good person and perform the next good act.",
+      "scenario": "The conversation about integrity runs long after dinner, while the unreturned borrowed tool is still in the hallway and the apology is still unsent.",
+      "practice": "Skip one conversation about self-improvement and do the concrete good act already in front of you."
+    },
+    {
+      "id": "epictetus-ench-1",
+      "author": "Epictetus",
+      "quote": "Some things are under our control, while others are not under our control. Under our control are conception, choice, desire, aversion, and, in a word, everything that is our own doing; not under our control are our body, our property, reputation, office, and, in a word, everything that is not our own doing.",
+      "work": "Enchiridion",
+      "section": "1",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "control",
+        "choice",
+        "freedom"
+      ],
+      "meaning": "The opening distinction of the Manual: what is yours is the use of impressions, choice, desire, and aversion. Body, property, reputation, and office are not yours in the same way, and treating them as yours produces turmoil.",
+      "scenario": "The promotion decision sits with a committee you do not control. What remains yours is the quality of the work you submit and the way you speak about the outcome afterwards.",
+      "practice": "Draw two short columns today: what is yours to choose, and what is not. Act only from the first."
+    },
+    {
+      "id": "epictetus-ench-5",
+      "author": "Epictetus",
+      "quote": "It is not the things themselves that disturb men, but their judgements about these things. For example, death is nothing dreadful, or else Socrates too would have thought so, but the judgement that death is dreadful, this is the dreadful thing.",
+      "work": "Enchiridion",
+      "section": "5",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "judgment",
+        "fear",
+        "death"
+      ],
+      "meaning": "Disturbance is located in judgement, not in the event. Even death, Epictetus says, is dreadful only when judged dreadful; Socrates is the example of a different verdict.",
+      "scenario": "A medical letter arrives with a routine follow-up request. The hours of dread before opening it are produced by the story around the envelope, not by the words inside.",
+      "practice": "When fear rises, write the event in one line and the judgement you added in a second line."
+    },
+    {
+      "id": "epictetus-ench-8",
+      "author": "Epictetus",
+      "quote": "Do not seek to have everything that happens happen as you wish, but wish for everything to happen as it actually does happen, and your life will be serene.",
+      "work": "Enchiridion",
+      "section": "8",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "acceptance",
+        "desire",
+        "serenity"
+      ],
+      "meaning": "Serenity is tied to wishing for what occurs, not to rearranging events to match preference. This is not passivity about action; it is refusing to make peace depend on the world obeying you.",
+      "scenario": "The outdoor plan is rained off. Fighting the weather in your head spoils the indoor hours that are actually available.",
+      "practice": "When a plan changes, say once what happened, then use the next available hour as it is."
+    },
+    {
+      "id": "epictetus-ench-9",
+      "author": "Epictetus",
+      "quote": "Disease is an impediment to the body, but not to the moral purpose, unless that consents. Lameness is an impediment to the leg, but not to the moral purpose.",
+      "work": "Enchiridion",
+      "section": "9",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "body",
+        "purpose",
+        "illness"
+      ],
+      "meaning": "Illness and injury limit the body. They limit character only if you agree that they do. The faculty of choice can remain intact even when walking or working cannot.",
+      "scenario": "A sprained ankle cancels the run and the weekend trip. The day can still hold a phone call to a friend, a slower meal, and a page of reading.",
+      "practice": "If your body is limited today, complete one act of attention or kindness that does not require full strength."
+    },
+    {
+      "id": "epictetus-ench-13",
+      "author": "Epictetus",
+      "quote": "If you wish to make progress, then be content to appear senseless and foolish in externals, do not make it your wish to give the appearance of knowing anything",
+      "work": "Enchiridion",
+      "section": "13",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "progress",
+        "reputation",
+        "humility"
+      ],
+      "meaning": "Progress often looks unimpressive from outside. Wanting to appear knowledgeable pulls attention back to externals and away from the actual work of judgement.",
+      "scenario": "At dinner someone asks about a book you have not finished. Pretending expertise is easier than saying you are still reading it.",
+      "practice": "Admit one thing you do not know today, without padding the admission."
+    },
+    {
+      "id": "epictetus-ench-15",
+      "author": "Epictetus",
+      "quote": "Remember that you ought to behave in life as you would at a banquet. As something is being passed around it comes to you; stretch out your hand and take a portion of it politely. It passes on; do not detain it. Or it has not come to you yet; do not project your desire to meet it, but wait until it comes in front of you.",
+      "work": "Enchiridion",
+      "section": "15",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "desire",
+        "timing",
+        "courtesy"
+      ],
+      "meaning": "Life is compared to a shared meal: take what arrives, do not clutch it as it moves on, and do not lunge for what has not yet reached you. Desire that races ahead of the dish becomes restless.",
+      "scenario": "A role you wanted goes to someone else this quarter. Grabbing at it through resentment, or rehearsing the next opening all night, both miss the portion already on your plate.",
+      "practice": "Notice one thing you are clutching or lunging toward, and let it pass or wait without commentary."
+    },
+    {
+      "id": "epictetus-ench-17",
+      "author": "Epictetus",
+      "quote": "Remember that you are an actor in a play, the character of which is determined by the Playwright: if He wishes the play to be short, it is short; if long, it is long; if He wishes you to play the part of a beggar, remember to act even this rôle adroitly",
+      "work": "Enchiridion",
+      "section": "17",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "role",
+        "acceptance",
+        "conduct"
+      ],
+      "meaning": "The part is assigned; the quality of the acting is yours. Length of life and social station are not chosen here. Skill consists in playing the given role well.",
+      "scenario": "The job this year is narrower than the one you trained for. Doing the narrower work carefully is still a complete performance of the part you have.",
+      "practice": "Name the role you actually have today and do one part of it with full attention."
+    },
+    {
+      "id": "epictetus-ench-20",
+      "author": "Epictetus",
+      "quote": "Bear in mind that it is not the man who reviles or strikes you that insults you, but it is your judgement that these men are insulting you. Therefore, when someone irritates you, be assured that it is your own opinion which has irritated you.",
+      "work": "Enchiridion",
+      "section": "20",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "insult",
+        "judgment",
+        "anger"
+      ],
+      "meaning": "Insult is completed by your assent. Another person's words can be rude; the sense of being degraded is a judgement you add. Delay helps, because the first rush of opinion is the one most likely to take over.",
+      "scenario": "A stranger mutters something as you pass. Replaying it for an hour gives the mutter a second life it did not earn.",
+      "practice": "If someone irritates you, wait ten breaths before deciding what the remark meant."
+    },
+    {
+      "id": "epictetus-ench-28",
+      "author": "Epictetus",
+      "quote": "If someone handed over your body to any person who met you, you would be vexed; but that you hand over your mind to any person that comes along, so that, if he reviles you, it is disturbed and troubled—are you not ashamed of that?",
+      "work": "Enchiridion",
+      "section": "28",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "mind",
+        "insult",
+        "custody"
+      ],
+      "meaning": "You would not casually give your body to a stranger. Epictetus asks why the mind is handed over so easily, so that another person's abuse can set its weather.",
+      "scenario": "A comment online is still open on your phone at midnight, and your mood is being run by someone you will never meet.",
+      "practice": "Close one feed or thread that is currently steering your mood."
+    },
+    {
+      "id": "epictetus-ench-43",
+      "author": "Epictetus",
+      "quote": "Everything has two handles, by one of which it ought to be carried and by the other not. If your brother wrongs you, do not lay hold of the matter by the handle of the wrong that he is doing, because this is the handle by which the matter ought not to be carried; but rather by the other handle—that he is your brother, that you were brought up together, and then you will be laying hold of the matter by the handle by which it ought to be carried.",
+      "work": "Enchiridion",
+      "section": "43",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "family",
+        "perspective",
+        "wrongdoing"
+      ],
+      "meaning": "The same event can be picked up by the handle of injury or by the handle of relationship. The second handle does not deny the wrong; it refuses to let the wrong be the only grip.",
+      "scenario": "A sibling forgets a promise and the first story is betrayal. The other handle is the long shared history and the next conversation that is still possible.",
+      "practice": "In one family or friendship friction, name the relationship handle before you name the injury."
+    },
+    {
+      "id": "epictetus-ench-48",
+      "author": "Epictetus",
+      "quote": "This is the position and character of a layman: He never looks for either help or harm from himself, but only from externals. This is the position and character of the philosopher: He looks for all his help or harm from himself.",
+      "work": "Enchiridion",
+      "section": "48",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "progress",
+        "responsibility",
+        "externals"
+      ],
+      "meaning": "The untrained person locates help and harm outside. The philosopher looks first to his own judgements and choices. Progress is a change of address for responsibility.",
+      "scenario": "A bad day is blamed entirely on traffic, the manager, and the weather. Some of that is real; the remaining question is what you did with the hours that were still yours.",
+      "practice": "At day's end, name one way you helped or harmed your own peace, without listing other people."
+    },
+    {
+      "id": "epictetus-ench-51",
+      "author": "Epictetus",
+      "quote": "How long will you still wait to think yourself worthy of the best things, and in nothing to transgress against the distinctions set up by the reason?",
+      "work": "Enchiridion",
+      "section": "51",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "urgency",
+        "practice",
+        "maturity"
+      ],
+      "meaning": "Delay disguises itself as waiting for a teacher, a better season, or more youth. Epictetus treats the reader as already grown: the principles are in hand, and postponement is the remaining obstacle.",
+      "scenario": "The notebook of intentions says 'start Monday' for the sixth time. Monday is a date; the next hour is the actual opening.",
+      "practice": "Begin the postponed practice today, even if the first attempt is short."
+    },
+    {
+      "id": "epictetus-disc-1-1",
+      "author": "Epictetus",
+      "quote": "My leg you will fetter, but my moral purpose not even Zeus himself has power to overcome.",
+      "work": "Discourses",
+      "section": "1.1",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "freedom",
+        "purpose",
+        "constraint"
+      ],
+      "meaning": "External force can bind the body. Moral purpose, the use of choice, is not seized by the same force. The sentence is a limit on tyranny, including the small tyrannies of fear.",
+      "scenario": "A policy at work restricts how you spend the afternoon. The restriction is real; the remaining freedom is whether you spend those hours resentfully or carefully.",
+      "practice": "Identify one constraint you cannot remove and one choice still open inside it."
+    },
+    {
+      "id": "epictetus-disc-1-18",
+      "author": "Epictetus",
+      "quote": "Ought we, therefore, to be angry with them, or rather pity them? Only show them their error and you will see how quickly they will desist from their mistakes.",
+      "work": "Discourses",
+      "section": "1.18",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "anger",
+        "error",
+        "pity"
+      ],
+      "meaning": "Wrongdoing is treated as error about good and evil. Anger assumes the other person saw clearly and chose harm; pity and instruction assume confusion. The second view leaves room to help.",
+      "scenario": "A neighbour repeats a rumour you know is false. Meeting it with heat hardens the story; a calm correction gives the mistake somewhere to go.",
+      "practice": "When someone is wrong today, try one clear correction before any angry reply."
+    },
+    {
+      "id": "epictetus-disc-1-24",
+      "author": "Epictetus",
+      "quote": "It is difficulties that show what men are. Consequently, when a difficulty befalls, remember that God, like a physical trainer, has matched you with a rugged young man.",
+      "work": "Discourses",
+      "section": "1.24",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "difficulty",
+        "training",
+        "character"
+      ],
+      "meaning": "Hardship is framed as a training partner, not a verdict. Character is disclosed under load. The match is uneven only if you refuse to use it.",
+      "scenario": "The first week in a new role is messy and public. Treating the mess as proof you do not belong wastes the very conditions in which skill is built.",
+      "practice": "Treat today's hardest task as training: finish one round of it before complaining about it."
+    },
+    {
+      "id": "epictetus-disc-2-18",
+      "author": "Epictetus",
+      "quote": "Every habit and faculty is confirmed and strengthened by the corresponding actions, that of walking by walking, that of running by running.",
+      "work": "Discourses",
+      "section": "2.18",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "habit",
+        "practice",
+        "character"
+      ],
+      "meaning": "Habits grow by repetition. Anger, avoidance, and attention all strengthen when exercised. The practical question is which action you are rehearsing today.",
+      "scenario": "Checking the same worrying thread every hour makes the worry easier to restart. Leaving it closed for an afternoon is also a repetition, of a different kind.",
+      "practice": "Repeat one helpful action three times today so the habit has something to grow on."
+    },
+    {
+      "id": "epictetus-disc-3-23",
+      "author": "Epictetus",
+      "quote": "Tell yourself, first of all, what kind of man you want to be; and then go ahead with what you are doing.",
+      "work": "Discourses",
+      "section": "3.23",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "identity",
+        "purpose",
+        "action"
+      ],
+      "meaning": "Action without a standard drifts. Epictetus asks for a prior decision about the kind of person you intend to be, then for conduct that matches that decision.",
+      "scenario": "The week fills with other people's urgencies. Without a sentence about who you mean to be in those urgencies, the loudest request wins.",
+      "practice": "Write one sentence describing the person you intend to be today, and check it at noon."
+    },
+    {
+      "id": "epictetus-disc-4-1",
+      "author": "Epictetus",
+      "quote": "So also in living, it is the knowledge of how to live. Now you have already heard this, as a general principle, but consider it also in its particular applications.",
+      "work": "Discourses",
+      "section": "4.1",
+      "translator": "W. A. Oldfather",
+      "themes": [
+        "freedom",
+        "knowledge",
+        "living"
+      ],
+      "meaning": "Freedom in living is compared to skill in writing or playing the harp: it comes from knowing how. The general slogan is not enough; it has to be applied to particular cases.",
+      "scenario": "You can recite a principle about control and still spend the evening trying to manage someone else's mood. The particular case is where the knowledge is tested.",
+      "practice": "Apply one principle you already know to a specific situation before the day ends."
+    },
+    {
+      "id": "seneca-letter-1",
+      "author": "Seneca",
+      "quote": "Therefore, Lucilius, do as you write me that you are doing: hold every hour in your grasp. Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's. While we are postponing, life speeds by.",
+      "work": "Letters",
+      "section": "1.2",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "time",
+        "attention",
+        "urgency"
+      ],
+      "meaning": "Time is treated as the one possession that cannot be stored. Grasping the present hour is practical: do today's work, and tomorrow is less burdened by leftovers.",
+      "scenario": "The afternoon disappears into small delays, and the real task is pushed to a tomorrow that will arrive already crowded.",
+      "practice": "Finish today's main task before opening any optional tab."
+    },
+    {
+      "id": "seneca-letter-2",
+      "author": "Seneca",
+      "quote": "Everywhere means nowhere. When a person spends all his time in foreign travel, he ends by having many acquaintances, but no friends.",
+      "work": "Letters",
+      "section": "2.2",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "attention",
+        "depth",
+        "reading"
+      ],
+      "meaning": "Scattered attention produces acquaintance without intimacy, whether in travel or in reading. Depth requires staying with a few things long enough to be changed by them.",
+      "scenario": "Twelve half-read articles sit in a queue and none of them has altered a single habit. One essay read twice would have done more.",
+      "practice": "Stay with one book or essay for twenty uninterrupted minutes."
+    },
+    {
+      "id": "seneca-letter-4",
+      "author": "Seneca",
+      "quote": "No evil is great which is the last evil of all. Death arrives; it would be a thing to dread, if it could remain with you. But death must either not come at all, or else must come and pass away.",
+      "work": "Letters",
+      "section": "4.3",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "death",
+        "fear",
+        "clarity"
+      ],
+      "meaning": "Death is framed as an end that cannot linger as a possessed state. Fear inflates it into a lasting condition; Seneca asks for a cooler description.",
+      "scenario": "A news alert about mortality sits in the chest all afternoon. The fact of death is old; the afternoon can still be used.",
+      "practice": "If fear of death or ending arises, write what you still intend to do with the hours you have today."
+    },
+    {
+      "id": "seneca-letter-5",
+      "author": "Seneca",
+      "quote": "Philosophy calls for plain living, but not for penance; and we may perfectly well be plain and neat at the same time.",
+      "work": "Letters",
+      "section": "5.5",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "simplicity",
+        "moderation",
+        "conduct"
+      ],
+      "meaning": "Simplicity is not a costume of discomfort. Philosophy asks for a plain life that remains decent and sociable, without luxury and without theatrical austerity.",
+      "scenario": "A new routine becomes a performance of cold showers and public self-denial. The quieter version is a simpler meal, a tidy room, and no announcement.",
+      "practice": "Choose one plain, decent option today instead of either excess or display."
+    },
+    {
+      "id": "seneca-letter-7",
+      "author": "Seneca",
+      "quote": "Associate with those who will make a better man of you. Welcome those whom you yourself can improve. The process is mutual; for men learn while they teach.",
+      "work": "Letters",
+      "section": "7.8",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "friendship",
+        "company",
+        "growth"
+      ],
+      "meaning": "Company is formative. Seek people who improve you, and offer the same to others. Teaching and learning run together.",
+      "scenario": "The usual evening group leaves you smaller and more cynical. One conversation with a steadier friend changes the tone of the night.",
+      "practice": "Spend time today with someone who tends to bring out your better judgement."
+    },
+    {
+      "id": "seneca-letter-9",
+      "author": "Seneca",
+      "quote": "If you would be loved, love.",
+      "work": "Letters",
+      "section": "9.6",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "friendship",
+        "love",
+        "initiative"
+      ],
+      "meaning": "Hecato's brief recipe, quoted by Seneca: affection is not waited for as a prize. It is begun. The person who wants friendship starts by offering it.",
+      "scenario": "You wait for a colleague to become warmer before you risk a generous word. The waiting keeps the room cool.",
+      "practice": "Offer one unprompted kindness to someone you hope to know better."
+    },
+    {
+      "id": "seneca-letter-13",
+      "author": "Seneca",
+      "quote": "There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality.",
+      "work": "Letters",
+      "section": "13.4",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "fear",
+        "imagination",
+        "anxiety"
+      ],
+      "meaning": "Fear outruns fact. Many threats frighten without arriving, and the suffering of anticipation is often larger than the event itself.",
+      "scenario": "An unread performance review is imagined as a disaster for two days. The actual meeting is shorter, mixed, and usable.",
+      "practice": "Write the feared outcome and the most likely outcome as two separate lines."
+    },
+    {
+      "id": "seneca-letter-16",
+      "author": "Seneca",
+      "quote": "This idea, however, clear though it is, must be strengthened and implanted more deeply by daily reflection; it is more important for you to keep the resolutions you have already made than to go on and make noble ones.",
+      "work": "Letters",
+      "section": "16.1",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "resolve",
+        "practice",
+        "constancy"
+      ],
+      "meaning": "New resolutions are cheap. The harder and more useful work is keeping the ones already made until they become settled purpose.",
+      "scenario": "A fresh plan for dawn writing is drafted while last week's plan is still unused. Keeping the old hour would matter more than designing a better one.",
+      "practice": "Keep one existing resolution today instead of inventing a new one."
+    },
+    {
+      "id": "seneca-letter-18",
+      "author": "Seneca",
+      "quote": "If you would not have a man flinch when the crisis comes, train him before it comes.",
+      "work": "Letters",
+      "section": "18.6",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "training",
+        "adversity",
+        "preparation"
+      ],
+      "meaning": "Steadiness in crisis is rehearsed beforehand. Voluntary simplicity and practice in easier times make the harder hour less alien.",
+      "scenario": "A busy week of skipped meals and late nights leaves no reserve when a real emergency arrives. A small earlier rehearsal would have helped.",
+      "practice": "Do one small voluntary inconvenience today, such as a simpler meal or a walk without headphones."
+    },
+    {
+      "id": "seneca-letter-23",
+      "author": "Seneca",
+      "quote": "Real joy, believe me, is a stern matter. Can one, do you think, despise death with a care-free countenance, or with a \"blithe and gay\" expression, as our young dandies are accustomed to say?",
+      "work": "Letters",
+      "section": "23.4",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "joy",
+        "seriousness",
+        "character"
+      ],
+      "meaning": "Joy, for Seneca, is not a light mood. It is a steady gladness that can stand near death, poverty, and pain without collapsing into performance.",
+      "scenario": "A good day is measured only by entertainment. The quieter gladness of having kept a promise does not look festive and still lasts longer.",
+      "practice": "Notice one quiet source of gladness today that does not depend on entertainment."
+    },
+    {
+      "id": "seneca-letter-28",
+      "author": "Seneca",
+      "quote": "You need a change of soul rather than a change of climate.",
+      "work": "Letters",
+      "section": "28.1",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "travel",
+        "restlessness",
+        "soul"
+      ],
+      "meaning": "Restlessness follows the traveller. Changing cities without changing the mind only relocates the same burden.",
+      "scenario": "A weekend away is planned to escape a mood that is packed in the same bag. The first evening in the new place feels familiar.",
+      "practice": "Before planning an escape, name the inner habit you would take with you."
+    },
+    {
+      "id": "seneca-letter-47",
+      "author": "Seneca",
+      "quote": "\"They are slaves,\" people declare. Nay, rather they are men.",
+      "work": "Letters",
+      "section": "47.1",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "dignity",
+        "justice",
+        "humanity"
+      ],
+      "meaning": "Status labels hide a shared humanity. Seneca refuses the reduction of people to their role, and reminds Lucilius that fortune has equal rights over everyone.",
+      "scenario": "A service worker is spoken about as if they were part of the furniture. A name, a thank-you, and eye contact restore the person.",
+      "practice": "Learn or use the name of one person who serves you today, and thank them directly."
+    },
+    {
+      "id": "seneca-letter-71",
+      "author": "Seneca",
+      "quote": "When a man does not know what harbour he is making for, no wind is the right wind.",
+      "work": "Letters",
+      "section": "71.3",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "purpose",
+        "direction",
+        "choice"
+      ],
+      "meaning": "Without a chosen end, every circumstance feels equally useless or equally promising. Direction makes judgement possible.",
+      "scenario": "A free Saturday fills with errands that do not add up to anything you care about, because the day had no harbour.",
+      "practice": "Name the harbour for this week in one sentence, and refuse one task that does not serve it."
+    },
+    {
+      "id": "seneca-letter-76",
+      "author": "Seneca",
+      "quote": "Wisdom comes haphazard to no man.",
+      "work": "Letters",
+      "section": "76.6",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "wisdom",
+        "effort",
+        "practice"
+      ],
+      "meaning": "Money and titles may arrive unasked. Wisdom does not. It is the result of trying, and the trying is worth the goods it aims at.",
+      "scenario": "You hope a calmer temperament will appear after a holiday. The temperament is built in ordinary Tuesdays, not delivered with the booking.",
+      "practice": "Give twenty focused minutes to the skill or virtue you say you want."
+    },
+    {
+      "id": "seneca-letter-78",
+      "author": "Seneca",
+      "quote": "For sometimes it is an act of bravery even to live.",
+      "work": "Letters",
+      "section": "78.2",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "courage",
+        "illness",
+        "endurance"
+      ],
+      "meaning": "Courage is not only dramatic risk. Enduring illness, fatigue, or a long obligation can be bravery, especially when others depend on you.",
+      "scenario": "Getting through a painful week of care for a relative is unglamorous and still requires a kind of nerve.",
+      "practice": "Do the next necessary act of care, even if the day feels heavy."
+    },
+    {
+      "id": "seneca-letter-93",
+      "author": "Seneca",
+      "quote": "We should strive, not to live long, but to live rightly; for to achieve long life you have need of Fate only, but for right living you need the soul.",
+      "work": "Letters",
+      "section": "93.2",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "mortality",
+        "quality",
+        "soul"
+      ],
+      "meaning": "Length of life is largely not yours to command. Right living is. A shorter life can be complete; a long one can be only duration.",
+      "scenario": "A birthday becomes a tally of years rather than a look at how the years were used. The useful question is what this year is for.",
+      "practice": "Write one way you want this year to be lived, not merely extended."
+    },
+    {
+      "id": "seneca-letter-101",
+      "author": "Seneca",
+      "quote": "Therefore, my dear Lucilius, begin at once to live, and count each separate day as a separate life.",
+      "work": "Letters",
+      "section": "101.10",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "presence",
+        "mortality",
+        "daily life"
+      ],
+      "meaning": "Life postponed is life unfinished. Treating each day as a complete life makes delay look like what it is: a refusal to begin.",
+      "scenario": "The good conversation, the walk, and the letter are all scheduled for a later season that keeps receding.",
+      "practice": "Treat today as complete: do one thing you have been saving for later."
+    },
+    {
+      "id": "seneca-letter-123",
+      "author": "Seneca",
+      "quote": "For I am communing with myself on this very topic—that nothing is heavy if one accepts it with a light heart, and that nothing need provoke one's anger if one does not add to one's pile of troubles by getting angry.",
+      "work": "Letters",
+      "section": "123.1",
+      "translator": "Richard M. Gummere",
+      "themes": [
+        "acceptance",
+        "anger",
+        "ease"
+      ],
+      "meaning": "Weight is increased by refusal and by anger. Accepting a discomfort does not make it pleasant; it stops you from stacking a second trouble on the first.",
+      "scenario": "The baker is late and the bread is poor. Irritation does not improve the loaf; eating later, or eating something else, keeps the morning intact.",
+      "practice": "When a small inconvenience arrives, handle it once and do not add a complaint."
+    }
+  ]
+}

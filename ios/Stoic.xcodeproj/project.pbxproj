@@ -1,0 +1,680 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B532B6C79DE490F76F438EE /* StoicWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEB51306C95FFBF370FEAB72 /* StoicWidgets.swift */; };
+		0F6D311CB161069B0AB5E244 /* StoicWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6B421F84D1966D4B413DAF23 /* StoicWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1D38989A7797A36CC40E84C0 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D31124C9A620829E873754D7 /* LibraryStore.swift */; };
+		218FD5796557E57EDFB0C57A /* canon.json in Resources */ = {isa = PBXBuildFile; fileRef = 2779035AAA6C5ACDCFEAADD9 /* canon.json */; };
+		287CBF248F9CCC9E7AC81B3D /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09B37A2CEB76EB5E5C82043F /* RootTabView.swift */; };
+		2D5D2C2744A5704F16F3F3DC /* StoicUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A072B5769F9B08B742437A /* StoicUITests.swift */; };
+		5D7EB2B04EB6935F13DD7B9E /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 842914F142B99804C96E56BC /* LibraryView.swift */; };
+		61E8D9FCD9163D0ED44C63A6 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40D11F534824D0E1DF765D45 /* Theme.swift */; };
+		6BD2FF6F4B926018282FCA8B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 09B42CF9B33A3E1DF1BC923A /* Assets.xcassets */; };
+		80A4621E10D72904E09C4662 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DFB79A065BE05AFA73244FAB /* Assets.xcassets */; };
+		83B9185CE693609C09D01C59 /* StoicCore in Frameworks */ = {isa = PBXBuildFile; productRef = 356668B7F7927E4823F6DE0B /* StoicCore */; };
+		887FE5F2422C8AE0001D8C5B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3977D4E5CA72C804170D63AB /* SettingsView.swift */; };
+		8C119EA2957E012BB0D3E01F /* canon.json in Resources */ = {isa = PBXBuildFile; fileRef = 2779035AAA6C5ACDCFEAADD9 /* canon.json */; };
+		93767B9624E38DB7B46D43E1 /* NotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 369FC80FABE0BFB36DF8278B /* NotificationScheduler.swift */; };
+		9FDFE294072CF7826776FA89 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19FE9D477DB15117E27D7CA0 /* TodayView.swift */; };
+		AD52CDA8C5727F47D9E0F47B /* PassageCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4FF06F321D5366F9167274 /* PassageCardView.swift */; };
+		B32A153CA465B41A75201056 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3D07DA1645941E49FD35904 /* Persistence.swift */; };
+		C6A43CC46694428E2AB8713E /* StoicCore in Frameworks */ = {isa = PBXBuildFile; productRef = 44E6A95D1D5FD4376388563C /* StoicCore */; };
+		FC7F8DD9FF6E307591007DD2 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B9A490A8CD0DA1E766D3FBD /* Haptics.swift */; };
+		FF70E2463319623CE9AA43A4 /* StoicApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB930C596CA49FFF5AF2137 /* StoicApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		349A6ABED69E4499E5E6E8CE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 30B006DEA19CF2EA9D042D11 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 06054BA28C3BC84326159D61;
+			remoteInfo = StoicWidgets;
+		};
+		6CEBF91694D94B02D0CCB8B7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 30B006DEA19CF2EA9D042D11 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CBDD54DC9786B65B1BD88453;
+			remoteInfo = Stoic;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EE998E8A527EACD0BE4CCB86 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0F6D311CB161069B0AB5E244 /* StoicWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		09B37A2CEB76EB5E5C82043F /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		09B42CF9B33A3E1DF1BC923A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		19FE9D477DB15117E27D7CA0 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		23D4F986A440D12CD8F46FBF /* StoicUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StoicUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2779035AAA6C5ACDCFEAADD9 /* canon.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = canon.json; sourceTree = "<group>"; };
+		369FC80FABE0BFB36DF8278B /* NotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationScheduler.swift; sourceTree = "<group>"; };
+		3977D4E5CA72C804170D63AB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3B9A490A8CD0DA1E766D3FBD /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		40D11F534824D0E1DF765D45 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		420760D8BC3CAA1B55193FC4 /* Stoic.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Stoic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		602B50DFDA1CF8F3EAF5BEF4 /* Stoic.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Stoic.entitlements; sourceTree = "<group>"; };
+		664A6A3D03A8AAD26654AD5F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6B421F84D1966D4B413DAF23 /* StoicWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = StoicWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D4FF06F321D5366F9167274 /* PassageCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassageCardView.swift; sourceTree = "<group>"; };
+		842914F142B99804C96E56BC /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		AEB51306C95FFBF370FEAB72 /* StoicWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoicWidgets.swift; sourceTree = "<group>"; };
+		B3B83C4DE96BF98DA8655D21 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BFB930C596CA49FFF5AF2137 /* StoicApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoicApp.swift; sourceTree = "<group>"; };
+		C9A072B5769F9B08B742437A /* StoicUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoicUITests.swift; sourceTree = "<group>"; };
+		D31124C9A620829E873754D7 /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		D3D07DA1645941E49FD35904 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		DFB79A065BE05AFA73244FAB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E8F3DB112BC54AFEDA68F574 /* StoicWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StoicWidgets.entitlements; sourceTree = "<group>"; };
+		FFC28842A309D2A150CCC6AE /* StoicCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = StoicCore; path = StoicCore; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4E8D02C41ABCA5B9283644B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83B9185CE693609C09D01C59 /* StoicCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		56957358B4D526FF9D1CE56E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C6A43CC46694428E2AB8713E /* StoicCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B53FF002B687EF5056A62E8 = {
+			isa = PBXGroup;
+			children = (
+				38C048640D8651AF4B3A2DDC /* Packages */,
+				23C618B0BEE30F921ED2FA85 /* Stoic */,
+				9C2551B70389C275A1EFCF5E /* stoic-cards */,
+				D977ECA23715C701F1F809A9 /* StoicUITests */,
+				6A433222A511EABF20F13A24 /* StoicWidgets */,
+				3DA571398D738D50F8D50B70 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		23C618B0BEE30F921ED2FA85 /* Stoic */ = {
+			isa = PBXGroup;
+			children = (
+				09B42CF9B33A3E1DF1BC923A /* Assets.xcassets */,
+				3B9A490A8CD0DA1E766D3FBD /* Haptics.swift */,
+				B3B83C4DE96BF98DA8655D21 /* Info.plist */,
+				D31124C9A620829E873754D7 /* LibraryStore.swift */,
+				842914F142B99804C96E56BC /* LibraryView.swift */,
+				369FC80FABE0BFB36DF8278B /* NotificationScheduler.swift */,
+				7D4FF06F321D5366F9167274 /* PassageCardView.swift */,
+				D3D07DA1645941E49FD35904 /* Persistence.swift */,
+				09B37A2CEB76EB5E5C82043F /* RootTabView.swift */,
+				3977D4E5CA72C804170D63AB /* SettingsView.swift */,
+				602B50DFDA1CF8F3EAF5BEF4 /* Stoic.entitlements */,
+				BFB930C596CA49FFF5AF2137 /* StoicApp.swift */,
+				40D11F534824D0E1DF765D45 /* Theme.swift */,
+				19FE9D477DB15117E27D7CA0 /* TodayView.swift */,
+			);
+			path = Stoic;
+			sourceTree = "<group>";
+		};
+		38C048640D8651AF4B3A2DDC /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				FFC28842A309D2A150CCC6AE /* StoicCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		3DA571398D738D50F8D50B70 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				420760D8BC3CAA1B55193FC4 /* Stoic.app */,
+				23D4F986A440D12CD8F46FBF /* StoicUITests.xctest */,
+				6B421F84D1966D4B413DAF23 /* StoicWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6A433222A511EABF20F13A24 /* StoicWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				DFB79A065BE05AFA73244FAB /* Assets.xcassets */,
+				664A6A3D03A8AAD26654AD5F /* Info.plist */,
+				E8F3DB112BC54AFEDA68F574 /* StoicWidgets.entitlements */,
+				AEB51306C95FFBF370FEAB72 /* StoicWidgets.swift */,
+			);
+			path = StoicWidgets;
+			sourceTree = "<group>";
+		};
+		9C2551B70389C275A1EFCF5E /* stoic-cards */ = {
+			isa = PBXGroup;
+			children = (
+				B2386B6FB11EC01047A46525 /* data */,
+			);
+			name = "stoic-cards";
+			path = ..;
+			sourceTree = "<group>";
+		};
+		B2386B6FB11EC01047A46525 /* data */ = {
+			isa = PBXGroup;
+			children = (
+				2779035AAA6C5ACDCFEAADD9 /* canon.json */,
+			);
+			path = data;
+			sourceTree = "<group>";
+		};
+		D977ECA23715C701F1F809A9 /* StoicUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C9A072B5769F9B08B742437A /* StoicUITests.swift */,
+			);
+			path = StoicUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		06054BA28C3BC84326159D61 /* StoicWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DCDAC18889368B299B9E03C /* Build configuration list for PBXNativeTarget "StoicWidgets" */;
+			buildPhases = (
+				197657A025DCE19E87A0B29A /* Sources */,
+				54CE65699D00D4DEDF5D68C3 /* Resources */,
+				4E8D02C41ABCA5B9283644B6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StoicWidgets;
+			packageProductDependencies = (
+				356668B7F7927E4823F6DE0B /* StoicCore */,
+			);
+			productName = StoicWidgets;
+			productReference = 6B421F84D1966D4B413DAF23 /* StoicWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		4D3632A76E2106E6A6DABECB /* StoicUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4BE0E6CE219E61B9CBAC2631 /* Build configuration list for PBXNativeTarget "StoicUITests" */;
+			buildPhases = (
+				1C46A7826634141F5789E419 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				953C23536D96285CD0673F7A /* PBXTargetDependency */,
+			);
+			name = StoicUITests;
+			packageProductDependencies = (
+			);
+			productName = StoicUITests;
+			productReference = 23D4F986A440D12CD8F46FBF /* StoicUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		CBDD54DC9786B65B1BD88453 /* Stoic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CDBCD89398E09C11ED5EFFF5 /* Build configuration list for PBXNativeTarget "Stoic" */;
+			buildPhases = (
+				48EC6B2A2EA6FA07E9579C31 /* Sources */,
+				1AE06932E3B1823D3A0C59E8 /* Resources */,
+				56957358B4D526FF9D1CE56E /* Frameworks */,
+				EE998E8A527EACD0BE4CCB86 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				48B4ADD680933E3C71B5BED2 /* PBXTargetDependency */,
+			);
+			name = Stoic;
+			packageProductDependencies = (
+				44E6A95D1D5FD4376388563C /* StoicCore */,
+			);
+			productName = Stoic;
+			productReference = 420760D8BC3CAA1B55193FC4 /* Stoic.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		30B006DEA19CF2EA9D042D11 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					06054BA28C3BC84326159D61 = {
+						ProvisioningStyle = Automatic;
+					};
+					4D3632A76E2106E6A6DABECB = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = CBDD54DC9786B65B1BD88453;
+					};
+					CBDD54DC9786B65B1BD88453 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6EEFACBE71DCAC32E0AD8301 /* Build configuration list for PBXProject "Stoic" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0B53FF002B687EF5056A62E8;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C2ABC06F6A10F40EB7F0BDD4 /* XCLocalSwiftPackageReference "StoicCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3DA571398D738D50F8D50B70 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CBDD54DC9786B65B1BD88453 /* Stoic */,
+				06054BA28C3BC84326159D61 /* StoicWidgets */,
+				4D3632A76E2106E6A6DABECB /* StoicUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1AE06932E3B1823D3A0C59E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6BD2FF6F4B926018282FCA8B /* Assets.xcassets in Resources */,
+				8C119EA2957E012BB0D3E01F /* canon.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		54CE65699D00D4DEDF5D68C3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80A4621E10D72904E09C4662 /* Assets.xcassets in Resources */,
+				218FD5796557E57EDFB0C57A /* canon.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		197657A025DCE19E87A0B29A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0B532B6C79DE490F76F438EE /* StoicWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C46A7826634141F5789E419 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D5D2C2744A5704F16F3F3DC /* StoicUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		48EC6B2A2EA6FA07E9579C31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC7F8DD9FF6E307591007DD2 /* Haptics.swift in Sources */,
+				1D38989A7797A36CC40E84C0 /* LibraryStore.swift in Sources */,
+				5D7EB2B04EB6935F13DD7B9E /* LibraryView.swift in Sources */,
+				93767B9624E38DB7B46D43E1 /* NotificationScheduler.swift in Sources */,
+				AD52CDA8C5727F47D9E0F47B /* PassageCardView.swift in Sources */,
+				B32A153CA465B41A75201056 /* Persistence.swift in Sources */,
+				287CBF248F9CCC9E7AC81B3D /* RootTabView.swift in Sources */,
+				887FE5F2422C8AE0001D8C5B /* SettingsView.swift in Sources */,
+				FF70E2463319623CE9AA43A4 /* StoicApp.swift in Sources */,
+				61E8D9FCD9163D0ED44C63A6 /* Theme.swift in Sources */,
+				9FDFE294072CF7826776FA89 /* TodayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		48B4ADD680933E3C71B5BED2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 06054BA28C3BC84326159D61 /* StoicWidgets */;
+			targetProxy = 349A6ABED69E4499E5E6E8CE /* PBXContainerItemProxy */;
+		};
+		953C23536D96285CD0673F7A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CBDD54DC9786B65B1BD88453 /* Stoic */;
+			targetProxy = 6CEBF91694D94B02D0CCB8B7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		012FD6442969FCA1ED65405E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = StoicWidgets/StoicWidgets.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StoicWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.noeris.stoic.widgets;
+				PRODUCT_NAME = StoicWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		1342129132B5C51368B8BEA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		54ADBBB128BC440E63858B8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.noeris.stoic.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Stoic;
+			};
+			name = Release;
+		};
+		66494AADFA1F6090BD1248F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Stoic/Stoic.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Stoic/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.noeris.stoic;
+				PRODUCT_NAME = Stoic;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6F645D9414DC16FC6D077C23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Stoic/Stoic.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Stoic/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.noeris.stoic;
+				PRODUCT_NAME = Stoic;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		859CD444BA72D211472F98C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = StoicWidgets/StoicWidgets.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StoicWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.noeris.stoic.widgets;
+				PRODUCT_NAME = StoicWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B66190476EBD383F30277E92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F0D1DE474CB697886A7E56BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.noeris.stoic.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Stoic;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4BE0E6CE219E61B9CBAC2631 /* Build configuration list for PBXNativeTarget "StoicUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0D1DE474CB697886A7E56BD /* Debug */,
+				54ADBBB128BC440E63858B8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4DCDAC18889368B299B9E03C /* Build configuration list for PBXNativeTarget "StoicWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				859CD444BA72D211472F98C6 /* Debug */,
+				012FD6442969FCA1ED65405E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6EEFACBE71DCAC32E0AD8301 /* Build configuration list for PBXProject "Stoic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B66190476EBD383F30277E92 /* Debug */,
+				1342129132B5C51368B8BEA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CDBCD89398E09C11ED5EFFF5 /* Build configuration list for PBXNativeTarget "Stoic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66494AADFA1F6090BD1248F0 /* Debug */,
+				6F645D9414DC16FC6D077C23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C2ABC06F6A10F40EB7F0BDD4 /* XCLocalSwiftPackageReference "StoicCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = StoicCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		356668B7F7927E4823F6DE0B /* StoicCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StoicCore;
+		};
+		44E6A95D1D5FD4376388563C /* StoicCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StoicCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 30B006DEA19CF2EA9D042D11 /* Project object */;
+}
