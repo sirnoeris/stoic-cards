@@ -10,33 +10,47 @@ struct StoicEntry: TimelineEntry {
 
 struct StoicProvider: TimelineProvider {
     func placeholder(in context: Context) -> StoicEntry {
-        StoicEntry(date: Date(), passage: loadPassage(for: Date())?.passage, isResurfaced: false)
+        StoicEntry(date: Date(), passage: loadSlots(from: Date()).first?.passage, isResurfaced: false)
     }
 
     func getSnapshot(in context: Context, completion: @escaping (StoicEntry) -> Void) {
-        completion(entry(for: Date()))
+        completion(entry(from: loadSlots(from: Date()).first, fallbackDate: Date()))
     }
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<StoicEntry>) -> Void) {
         let now = Date()
-        let entry = entry(for: now)
-        let nextMidnight = Calendar.current.nextDate(
-            after: now,
-            matching: DateComponents(hour: 0, minute: 1),
-            matchingPolicy: .nextTime
-        ) ?? now.addingTimeInterval(60 * 60 * 6)
-        completion(Timeline(entries: [entry], policy: .after(nextMidnight)))
+        let slots = loadSlots(from: now)
+        let entries = slots.map { slot in
+            StoicEntry(date: slot.date, passage: slot.passage, isResurfaced: slot.isResurfaced)
+        }
+        let fallback = [StoicEntry(date: now, passage: nil, isResurfaced: false)]
+        let timelineEntries = entries.isEmpty ? fallback : entries
+        let reloadAfter: Date
+        if WidgetTimelinePlanner.mode() == .rotating, let last = timelineEntries.last {
+            reloadAfter = last.date.addingTimeInterval(WidgetTimelinePlanner.rotatingInterval)
+        } else {
+            reloadAfter = Calendar.current.nextDate(
+                after: now,
+                matching: DateComponents(hour: 0, minute: 1),
+                matchingPolicy: .nextTime
+            ) ?? now.addingTimeInterval(60 * 60 * 6)
+        }
+        completion(Timeline(entries: timelineEntries, policy: .after(reloadAfter)))
     }
 
-    private func entry(for date: Date) -> StoicEntry {
-        let selection = loadPassage(for: date)
-        return StoicEntry(date: date, passage: selection?.passage, isResurfaced: selection?.isResurfaced ?? false)
+    private func entry(from slot: WidgetTimelineSlot?, fallbackDate: Date) -> StoicEntry {
+        StoicEntry(
+            date: slot?.date ?? fallbackDate,
+            passage: slot?.passage,
+            isResurfaced: slot?.isResurfaced ?? false
+        )
     }
 
-    private func loadPassage(for date: Date) -> DailySelection? {
-        guard let canon = try? CanonLoader.load(from: .main) else { return nil }
-        return DailySelector.selection(
-            on: date,
+    private func loadSlots(from date: Date) -> [WidgetTimelineSlot] {
+        guard let canon = try? CanonLoader.load(from: .main) else { return [] }
+        return WidgetTimelinePlanner.plan(
+            mode: WidgetTimelinePlanner.mode(),
+            now: date,
             passages: canon.passages,
             saved: AppGroupStore.loadResurfacing()
         )
@@ -49,27 +63,46 @@ struct StoicWidgetView: View {
     @Environment(\.colorScheme) private var scheme
 
     var body: some View {
-        switch family {
-        case .accessoryInline:
-            Text(inlineText)
-        case .accessoryRectangular:
-            VStack(alignment: .leading, spacing: 2) {
-                Text(entry.passage?.author ?? "Stoic")
-                    .font(.caption.weight(.semibold))
-                Text(entry.passage?.quote ?? "Today’s passage")
-                    .font(.caption)
-                    .lineLimit(2)
+        Group {
+            switch family {
+            case .accessoryInline:
+                Text(inlineText)
+            case .accessoryRectangular:
+                lockScreenQuote
+            default:
+                homeScreen
             }
-        default:
-            homeScreen
         }
+        .widgetURL(deepLink)
+    }
+
+    private var deepLink: URL? {
+        guard let id = entry.passage?.id else { return nil }
+        return StoicDeepLink.passageURL(id: id)
     }
 
     private var inlineText: String {
         if let passage = entry.passage {
-            return "\(passage.author): \(passage.themes.first ?? "Stoic")"
+            return passage.shortQuote
         }
         return "Stoic"
+    }
+
+    private var lockScreenQuote: some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(entry.passage?.shortQuote ?? "Open Stoic for today’s passage.")
+                .font(.caption)
+                .lineLimit(3)
+                .minimumScaleFactor(0.85)
+                .multilineTextAlignment(.leading)
+            if let passage = entry.passage {
+                Text("— \(passage.shortAuthorName)")
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
+                    .opacity(0.8)
+            }
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
     }
 
     private var homeScreen: some View {
@@ -101,7 +134,7 @@ struct StoicHomeWidget: Widget {
                 }
         }
         .configurationDisplayName("Today’s Passage")
-        .description("A warm literary card with today’s Stoic quote.")
+        .description("A warm literary card with a Stoic quote.")
         .supportedFamilies([.systemSmall, .systemMedium])
     }
 }
@@ -115,7 +148,7 @@ struct StoicLockWidget: Widget {
                 }
         }
         .configurationDisplayName("Stoic Lock Screen")
-        .description("Today’s quote or theme on the Lock Screen.")
+        .description("A short Stoic quote on the Lock Screen.")
         .supportedFamilies([.accessoryRectangular, .accessoryInline])
     }
 }

@@ -13,6 +13,7 @@ final class LibraryStore: ObservableObject {
     @Published var todayReflection = ""
     @Published var streak = 0
     @Published var lastError: String?
+    @Published var focusedPassageID: String?
 
     private let context: ModelContext
     private let calendar = Calendar.current
@@ -24,6 +25,18 @@ final class LibraryStore: ObservableObject {
     }
 
     var passages: [Passage] { canon.passages }
+
+    var displayedTodayPassage: Passage? {
+        if let focusedPassageID, let passage = passage(id: focusedPassageID) {
+            return passage
+        }
+        return todaySelection?.passage
+    }
+
+    func openPassage(id: String) {
+        guard passage(id: id) != nil else { return }
+        focusedPassageID = id
+    }
 
     func refresh(now: Date = Date()) {
         do {

@@ -9,7 +9,7 @@ cd ios/StoicCore
 swift test
 ```
 
-Expect 50–60 passages, unique IDs/quotes/citations, required fields, deterministic daily selection across 365 days, and passing streak / spaced-return tests.
+Expect 56 passages, unique IDs/quotes/citations, required fields including `shortQuote` (≤ 65 characters with ending punctuation), `shortAuthorName` mapping, deterministic daily selection across 365 days, 2-hour rotating widget timelines, random notification plans, and passing streak / spaced-return tests.
 
 ## Simulator build
 

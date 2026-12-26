@@ -41,6 +41,9 @@ public enum CanonLoader {
             guard Citation.isValid(passage: passage) else {
                 throw StoicCoreError.canonInvalid
             }
+            guard ShortQuote.isValid(passage.shortQuote) else {
+                throw StoicCoreError.canonInvalid
+            }
             if !ids.insert(passage.id).inserted { throw StoicCoreError.canonInvalid }
             if !quotes.insert(passage.quote).inserted { throw StoicCoreError.canonInvalid }
             let citationKey = "\(passage.author)|\(passage.work)|\(passage.section)"

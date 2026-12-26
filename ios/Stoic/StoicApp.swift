@@ -1,13 +1,18 @@
 import SwiftData
 import SwiftUI
 import StoicCore
+import UserNotifications
 
 @main
 struct StoicApp: App {
     @StateObject private var store: LibraryStore
     @AppStorage("appearancePreference") private var appearanceRaw = AppearancePreference.system.rawValue
+    @AppStorage("reminderEnabled") private var reminderEnabled = false
+    @AppStorage("reminderHour") private var reminderHour = 8
+    @AppStorage("reminderMinute") private var reminderMinute = 0
 
     private let container: ModelContainer
+    private static let notificationDelegate = NotificationOpenDelegate()
 
     init() {
         let arguments = ProcessInfo.processInfo.arguments
@@ -26,6 +31,7 @@ struct StoicApp: App {
         } catch {
             fatalError("Unable to start Stoic: \(error)")
         }
+        UNUserNotificationCenter.current().delegate = Self.notificationDelegate
     }
 
     var body: some Scene {
@@ -33,6 +39,23 @@ struct StoicApp: App {
             RootTabView()
                 .environmentObject(store)
                 .preferredColorScheme(AppearancePreference(rawValue: appearanceRaw)?.colorScheme)
+                .onOpenURL { url in
+                    if let id = StoicDeepLink.passageID(from: url) {
+                        store.openPassage(id: id)
+                    }
+                }
+                .task {
+                    Self.notificationDelegate.onOpenPassage = { id in
+                        store.openPassage(id: id)
+                    }
+                    await NotificationScheduler.rescheduleAll(
+                        reminderEnabled: reminderEnabled,
+                        hour: reminderHour,
+                        minute: reminderMinute,
+                        passages: store.passages,
+                        saved: store.savedStates()
+                    )
+                }
         }
         .modelContainer(container)
     }
@@ -49,5 +72,33 @@ struct StoicApp: App {
         let url = URL.applicationSupportDirectory.appending(path: "StoicStore.store")
         try? FileManager.default.removeItem(at: url)
         AppGroupStore.defaults.removeObject(forKey: AppGroupStore.resurfacingKey)
+        AppGroupStore.defaults.removeObject(forKey: AppGroupStore.widgetModeKey)
+        UserDefaults.standard.removeObject(forKey: NotificationScheduler.randomEnabledKey)
+        UserDefaults.standard.removeObject(forKey: NotificationScheduler.randomCountKey)
+        UserDefaults.standard.removeObject(forKey: NotificationScheduler.randomStartHourKey)
+        UserDefaults.standard.removeObject(forKey: NotificationScheduler.randomEndHourKey)
+    }
+}
+
+final class NotificationOpenDelegate: NSObject, UNUserNotificationCenterDelegate {
+    var onOpenPassage: ((String) -> Void)?
+
+    func userNotificationCenter(
+        _ center: UNUserNotificationCenter,
+        willPresent notification: UNNotification
+    ) async -> UNNotificationPresentationOptions {
+        [.banner, .sound]
+    }
+
+    func userNotificationCenter(
+        _ center: UNUserNotificationCenter,
+        didReceive response: UNNotificationResponse
+    ) async {
+        let info = response.notification.request.content.userInfo
+        if let id = info[StoicDeepLink.passageUserInfoKey] as? String {
+            await MainActor.run {
+                onOpenPassage?(id)
+            }
+        }
     }
 }

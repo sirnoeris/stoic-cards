@@ -3,6 +3,7 @@ import Foundation
 public enum AppGroupStore {
     public static let suiteName = "group.com.noeris.stoic"
     public static let resurfacingKey = "stoic.resurfacing.snapshot"
+    public static let widgetModeKey = "stoic.widget.mode"
 
     public static var defaults: UserDefaults {
         UserDefaults(suiteName: suiteName) ?? .standard
