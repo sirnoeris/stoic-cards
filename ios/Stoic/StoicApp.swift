@@ -69,8 +69,24 @@ struct StoicApp: App {
     }
 
     private static func clearPersistentStore() {
-        let url = URL.applicationSupportDirectory.appending(path: "StoicStore.store")
-        try? FileManager.default.removeItem(at: url)
+        var storeURLs = [
+            URL.applicationSupportDirectory.appending(path: "StoicStore.store")
+        ]
+        if let groupURL = FileManager.default.containerURL(
+            forSecurityApplicationGroupIdentifier: AppGroupStore.suiteName
+        ) {
+            storeURLs.append(
+                groupURL
+                    .appending(path: "Library")
+                    .appending(path: "Application Support")
+                    .appending(path: "StoicStore.store")
+            )
+        }
+        for url in storeURLs {
+            for suffix in ["", "-shm", "-wal"] {
+                try? FileManager.default.removeItem(at: URL(fileURLWithPath: url.path + suffix))
+            }
+        }
         AppGroupStore.defaults.removeObject(forKey: AppGroupStore.resurfacingKey)
         AppGroupStore.defaults.removeObject(forKey: AppGroupStore.widgetModeKey)
         UserDefaults.standard.removeObject(forKey: NotificationScheduler.randomEnabledKey)

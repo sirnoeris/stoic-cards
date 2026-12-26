@@ -31,7 +31,7 @@ struct SettingsView: View {
                     .accessibilityIdentifier("settings.appearance")
                 }
 
-                Section("Widget Mode") {
+                Section("Widget Rotation") {
                     Picker("Widget Mode", selection: $widgetModeRaw) {
                         ForEach(WidgetMode.allCases) { mode in
                             Text(mode.title).tag(mode.rawValue)
@@ -73,6 +73,9 @@ struct SettingsView: View {
                     Toggle("Random quotes", isOn: $randomQuotesEnabled)
                         .accessibilityIdentifier("settings.random.toggle")
                         .frame(minHeight: 44)
+                        .id("randomQuotes")
+                    Text("Quotes per day")
+                        .foregroundStyle(randomQuotesEnabled ? StoicTheme.text(scheme) : StoicTheme.secondary(scheme))
                     Picker("Quotes per day", selection: $randomQuotesPerDay) {
                         Text("1").tag(1)
                         Text("2").tag(2)
@@ -127,6 +130,11 @@ struct SettingsView: View {
                 if ProcessInfo.processInfo.arguments.contains("-scrollSettingsCredits") {
                     DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
                         proxy.scrollTo("credits", anchor: .bottom)
+                    }
+                }
+                if ProcessInfo.processInfo.arguments.contains("-scrollSettingsRandom") {
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
+                        proxy.scrollTo("randomQuotes", anchor: .top)
                     }
                 }
             }
