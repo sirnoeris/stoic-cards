@@ -18,6 +18,14 @@ Stoic is a native iPhone app for one daily reading from the Stoic canon.
 - Settings for appearance, a morning reminder, a gentle streak, and translator credits.
 - Home Screen and Lock Screen widgets.
 
+## What v2 adds
+
+- A `shortQuote` of at most 65 characters on every passage, used by the Lock Screen widget.
+- Quote-first `accessoryRectangular` Lock Screen layout with a compact author footer.
+- Widget Mode: rotating every two hours (default) or the deterministic daily passage.
+- Optional random Lock Screen quote notifications during a waking window.
+- Widget and notification taps open that exact passage in the app.
+
 ## What v1 leaves out
 
 - Multiple-choice quizzes and score badges.

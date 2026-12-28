@@ -35,5 +35,16 @@
 	</array>
 	<key>UIUserInterfaceStyle</key>
 	<string>Automatic</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.noeris.stoic</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>stoic</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>

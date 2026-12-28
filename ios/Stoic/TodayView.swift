@@ -7,11 +7,11 @@ struct TodayView: View {
     var body: some View {
         NavigationStack {
             Group {
-                if let selection = store.todaySelection {
+                if let passage = store.displayedTodayPassage {
                     PassageCardView(
-                        passage: selection.passage,
-                        isResurfaced: selection.isResurfaced,
-                        showPractice: true
+                        passage: passage,
+                        isResurfaced: store.focusedPassageID == nil && (store.todaySelection?.isResurfaced ?? false),
+                        showPractice: store.focusedPassageID == nil || store.focusedPassageID == store.todaySelection?.passage.id
                     )
                 } else {
                     ContentUnavailableView("Canon unavailable", systemImage: "book.closed")

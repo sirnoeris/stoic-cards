@@ -81,7 +81,13 @@ final class StoicUITests: XCTestCase {
         }
         let toggle = app.switches["settings.reminder.toggle"]
         XCTAssertTrue(toggle.waitForExistence(timeout: 3))
-        XCTAssertTrue(app.staticTexts["settings.credits"].exists || app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "George Long")).firstMatch.exists)
+        XCTAssertTrue(app.segmentedControls["settings.widget.mode"].waitForExistence(timeout: 3) || app.buttons["Rotating (every 2h)"].waitForExistence(timeout: 2) || app.buttons["Daily"].exists)
+        XCTAssertTrue(app.switches["settings.random.toggle"].waitForExistence(timeout: 3))
+        if !(app.staticTexts["settings.credits"].exists || app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "George Long")).firstMatch.exists) {
+            app.swipeUp()
+            app.swipeUp()
+        }
+        XCTAssertTrue(app.staticTexts["settings.credits"].waitForExistence(timeout: 3) || app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "George Long")).firstMatch.waitForExistence(timeout: 2))
     }
 
     @discardableResult

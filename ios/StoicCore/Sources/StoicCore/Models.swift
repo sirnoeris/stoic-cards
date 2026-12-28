@@ -11,6 +11,7 @@ public struct Passage: Codable, Equatable, Identifiable, Hashable, Sendable {
     public let id: String
     public let author: String
     public let quote: String
+    public let shortQuote: String
     public let work: String
     public let section: String
     public let translator: String
@@ -25,6 +26,27 @@ public struct Passage: Codable, Equatable, Identifiable, Hashable, Sendable {
 
     public var translatorLine: String {
         "\(translator) translation"
+    }
+
+    public var source: String {
+        citationLine
+    }
+
+    public var text: String {
+        quote
+    }
+
+    public var shortAuthorName: String {
+        switch author {
+        case "Marcus Aurelius":
+            return "Marcus"
+        case "Seneca":
+            return "Seneca"
+        case "Epictetus":
+            return "Epictetus"
+        default:
+            return author
+        }
     }
 
     public var shareText: String {

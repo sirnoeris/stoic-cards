@@ -17,7 +17,7 @@ public enum Citation {
 
     public static func isValid(passage: Passage) -> Bool {
         let fields = [
-            passage.id, passage.author, passage.quote, passage.work,
+            passage.id, passage.author, passage.quote, passage.shortQuote, passage.work,
             passage.section, passage.translator, passage.meaning,
             passage.scenario, passage.practice
         ]
